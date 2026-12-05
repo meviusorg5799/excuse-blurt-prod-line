@@ -1,0 +1,1 @@
+That was prod?! I only ran it there because staging was empty — oh God, was that backup table in the same DROP?
